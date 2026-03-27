@@ -1,0 +1,33 @@
+{
+  "frames": {
+    "logo": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    }
+  },
+  "meta": {
+    "image": "atlas.png",
+    "format": "RGBA",
+    "size": {
+      "w": 1024,
+      "h": 720
+    },
+    "scale": "1"
+  }
+}
